@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mani | Web Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="#home" class="logo">Mani<span>.dev</span></a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"
+                aria-controls="nav-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact" class="nav-contact">Contact</a></li>
+                <li><a href="#services">Services</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hi, I'm <span class="gradient-text">Mani</span></h1>
+
+                <h2>
+                    I'm a <span id="typing"></span><span class="cursor">|</span>
+                </h2>
+
+                <p class="description">
+                    I design and develop modern, responsive websites
+                    that help businesses build their digital presence
+                    and stand out online.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        View My Work ↗
+                    </a>
+
+                    <a href="#contact" class="btn btn-secondary">
+                        Contact Me
+                    </a>
+
+                    <a href="resume.pdf" class="btn btn-outline" download>
+                        <i class="fas fa-download"></i>
+                        Download Resume
+                    </a>
+
+
+                </div>
+
+                <div class="social-links">
+                    <a href="#" target="_blank">GitHub ↗</a>
+                    <a href="#" target="_blank">LinkedIn ↗</a>
+                </div>
+
+            </div>
+
+            <!-- Animated Visual -->
+            <div class="hero-visual">
+
+                <div class="glow-circle"></div>
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="floating-card">
+                    <span>💻</span>
+                    <p>Building Digital Experiences</p>
+                </div>
+
+            </div>
+
+            <a href="#about" class="scroll-down">
+                SCROLL TO EXPLORE ↓
+            </a>
+
+        </section>
+
+        <!-- About Section -->
+        <section class="section reveal" id="about">
+
+            <div class="section-heading">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About <span class="gradient-text">Me</span></h2>
+            </div>
+
+            <div class="about-card">
+                <p>
+                    I'm a web developer who enjoys turning ideas into
+                    clean, useful, and engaging websites.
+                </p>
+
+                <p>
+                    I focus on responsive layouts, thoughtful design,
+                    and smooth user experiences.
+                </p>
+
+                <p>
+                    My goal is to help businesses present their work
+                    online with confidence.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section reveal" id="skills">
+
+            <div class="section-heading">
+                <p class="eyebrow">WHAT I WORK WITH</p>
+                <h2>My <span class="gradient-text">Skills</span></h2>
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill">
+                    <span>🌐</span>
+                    <h3>HTML5</h3>
+                    <p>Semantic page structure</p>
+                </article>
+
+                <article class="skill">
+                    <span>🎨</span>
+                    <h3>CSS3</h3>
+                    <p>Responsive and animated UI</p>
+                </article>
+
+                <article class="skill">
+                    <span>⚡</span>
+                    <h3>JavaScript</h3>
+                    <p>Interactive experiences</p>
+                </article>
+
+                <article class="skill">
+                    <span>🐍</span>
+                    <h3>Python</h3>
+                    <p>Programming and logic</p>
+                </article>
+
+                <article class="skill">
+                    <span>⚙️</span>
+                    <h3>Django</h3>
+                    <p>Backend development</p>
+                </article>
+
+                <article class="skill">
+                    <span>🗄️</span>
+                    <h3>MySQL</h3>
+                    <p>Database fundamentals</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Projects Section -->
+        <section class="section reveal" id="projects">
+
+            <div class="section-heading">
+                <p class="eyebrow">SOME THINGS I'VE BUILT</p>
+                <h2>Featured <span class="gradient-text">Projects</span></h2>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- Restaurant Project -->
+                <article class="project-card">
+
+                    <div class="project-cover restaurant-cover">
+                        <img src="images/restaurant.png" alt="Restaurant Website Preview">
+                    </div>
+
+                    <div class="project-info">
+                        <h3>Restaurant Website Demo</h3>
+
+                        <p>
+                            A restaurant website concept featuring
+                            menu browsing, food categories, and
+                            a cart experience.
+                        </p>
+
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <a href="https://mani-547.github.io/urban_spice/" class="project-link" target="_blank"
+                                rel="noopener noreferrer">
+                                Live Demo ↗
+                            </a>
+                        </div>
+                    </div>
+
+                </article>
+
+                <!-- GlowCare Project -->
+                <article class="project-card">
+
+                    <div class="project-cover glowcare-cover">
+                        <img src="images/glowcare1.png" alt="GlowCare Homepage">
+                        <img src="images/glowcare2.png" alt="GlowCare Booking Page">
+                        <img src="images/glowcare3.png" alt="GlowCare Services Page">
+                    </div>
+
+                    <div class="project-info">
+                        <h3>GlowCare</h3>
+
+                        <p>
+                            A skincare-focused web project designed
+                            to present products through a clean,
+                            user-friendly interface.
+                        </p>
+
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>Django</span>
+                            <span>HTML/CSS</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <a href="https://glowcare-mhdy.onrender.com" class="project-link" target="_blank"
+                                rel="noopener noreferrer">
+                                Live Demo ↗
+                            </a>
+                        </div>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="section contact-section" id="contact">
+
+            <div class="contact-heading reveal">
+                <span class="contact-tag">GET IN TOUCH</span>
+                <h2>Let's Work <span>Together</span></h2>
+                <p>
+                    Have a project in mind? Let's create something amazing together.
+                </p>
+            </div>
+
+            <div class="contact-container">
+
+                <!-- LEFT SIDE -->
+                <div class="contact-info reveal">
+
+                    <h3>Let's Talk</h3>
+
+                    <p class="contact-description">
+                        I'm open to freelance projects, website development
+                        opportunities, and collaborations.
+                    </p>
+
+                    <a href="mailto:narimbillimanikumar@gmail.com" class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email Me</h4>
+                            <p>Let's discuss your project</p>
+                        </div>
+                        <span class="contact-arrow">↗</span>
+                    </a>
+
+                    <a href="https://wa.me/917989900407" class="contact-card">
+                        <div class="contact-icon whatsapp-icon">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>Let's connect directly</p>
+                        </div>
+                        <span class="contact-arrow">↗</span>
+                    </a>
+
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <div class="contact-icon linkedin-icon">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </div>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <p>Connect professionally</p>
+                        </div>
+                        <span class="contact-arrow">↗</span>
+                    </a>
+
+                </div>
+
+                <!-- RIGHT SIDE FORM -->
+                <div class="contact-form-wrapper ">
+
+                    <h3>Send Me a Message</h3>
+
+                    <form id="contact-form" action="https://formspree.io/f/maeovazy" method="POST">
+
+
+                        <div class="form-group">
+                            <label for="contact-name">Your Name</label>
+                            <input type="text" id="contact-name" name="name" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email">Your Email</label>
+                            <input type="email" id="contact-email" name="email" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-subject">Subject</label>
+                            <input type="text" id="contact-subject" name="subject" placeholder="Enter subject">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-message">Your Message</label>
+                            <textarea id="contact-message" name="message" rows="5" placeholder="Write your message..."
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="contact-submit">
+                            Send Message <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                        <p id="form-status"></p>
+
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SERVICES SECTION -->
+        <section class="section services-section" id="services">
+
+            <div class="services-heading reveal">
+                <span class="services-tag">WHAT I DO</span>
+                <h2>My <span>Services</span></h2>
+                <p>Creative solutions to help your business grow online.</p>
+            </div>
+
+            <div class="services-grid">
+
+                <!-- SERVICE 1 -->
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+
+                    <h3>Website Development</h3>
+
+                    <p>
+                        Modern, responsive, and professional websites
+                        built to establish your business online.
+                    </p>
+
+                    <ul>
+                        <li>Responsive Design</li>
+                        <li>Modern UI/UX</li>
+                        <li>Fast Performance</li>
+                    </ul>
+
+                    <a href="#contact" class="service-link">
+                        Let's Discuss <span>↗</span>
+                    </a>
+                </div>
+
+                <!-- SERVICE 2 -->
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+
+                    <h3>Frontend Development</h3>
+
+                    <p>
+                        Beautiful user interfaces with smooth animations
+                        and engaging interactive experiences.
+                    </p>
+
+                    <ul>
+                        <li>Interactive Interfaces</li>
+                        <li>Smooth Animations</li>
+                        <li>Mobile Friendly</li>
+                    </ul>
+
+                    <a href="#contact" class="service-link">
+                        Let's Discuss <span>↗</span>
+                    </a>
+                </div>
+
+                <!-- SERVICE 3 -->
+                <div class="service-card reveal">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-rocket"></i>
+                    </div>
+
+                    <h3>Website Redesign</h3>
+
+                    <p>
+                        Transform outdated websites into modern,
+                        attractive, and professional experiences.
+                    </p>
+
+                    <ul>
+                        <li>Modern Visual Design</li>
+                        <li>Better User Experience</li>
+                        <li>Improved Responsiveness</li>
+                    </ul>
+
+                    <a href="#contact" class="service-link">
+                        Let's Discuss <span>↗</span>
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="services-bottom reveal">
+                <p>LET'S TURN YOUR IDEAS INTO REALITY</p>
+            </div>
+
+        </section>
+
+
+
+
+
+
+
+    </main>
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© <span id="year"></span> Mani.dev · Built with care</p>
+    </footer>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Mani%2C%20I%20visited%20your%20portfolio%20and%20want%20to%20discuss%20a%20website%20project."
+        class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        WhatsApp ↗
+    </a>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
